@@ -29,3 +29,6 @@ Open-source demos I built to show how I design, test, and document software. All
 | [repo-leak-scan](https://github.com/jerrylroach/repo-leak-scan) | Scans a working tree and full git history for secrets, internal names and hidden control characters (Python) |
 | [failure-miner](https://github.com/jerrylroach/failure-miner) | Finds where a model is wrong and turns failures into eval and training data: pass@k, failure taxonomy, grader audit, leakage-safe exports (Python) |
 | [agentic-os-template](https://github.com/jerrylroach/agentic-os-template) | Starter template giving AI coding agents a persistent, auditable working memory: tasks, handoffs, roles, skills, evals (Python) |
+| [tool-guard](https://github.com/jerrylroach/tool-guard) | Claude Code mod: configurable guardrails and a redacted audit log for tool calls (TypeScript) |
+| [instruction-builder](https://github.com/jerrylroach/instruction-builder) | Claude Code mod: `/brief` templates and shorthand expansion for structured instructions (TypeScript) |
+| [session-badge](https://github.com/jerrylroach/session-badge) | Claude Code mod: session id, model and directory above the prompt, with a `/session-id` command (TypeScript) |
