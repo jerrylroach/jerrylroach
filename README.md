@@ -5,3 +5,19 @@ I’m a data engineering tech lead based in Austin, Texas. I build streaming and
 - **Streaming and batch:** Kafka, Flink, Spark, and Java
 - **Lakehouse:** Apache Iceberg, Avro, and Trino
 - **Focus areas:** Sessionization, incremental processing, schema evolution, and operating multi-terabyte daily pipelines
+
+## Selected projects
+
+Open-source demos I built to show how I design, test, and document software. All use synthetic data and ship with tests and CI.
+
+| Project | What it shows |
+|---|---|
+| [netadmin-mcp](https://github.com/jerrylroach/netadmin-mcp) | Read-only MCP server for network administration, with explainable alert triage (TypeScript) |
+| [fitness-mcp](https://github.com/jerrylroach/fitness-mcp) | MCP server and analyzer for cycling data: power metrics and a fitness/fatigue model (Python) |
+| [approval-gated-assistant](https://github.com/jerrylroach/approval-gated-assistant) | LLM messaging assistant where nothing sends without human approval, with a tamper-evident audit log (TypeScript) |
+| [adaptive-training-planner](https://github.com/jerrylroach/adaptive-training-planner) | Periodized training planner with skip/refill re-planning and Zwift workout export (TypeScript) |
+| [strategy-backtester](https://github.com/jerrylroach/strategy-backtester) | Paper-only, rules-based backtester with realistic limit-order fills (Python) |
+| [healthkit-bridge-ios](https://github.com/jerrylroach/healthkit-bridge-ios) | SwiftUI HealthKit dashboard with a tested sync client (Swift) |
+| [agent-handoff-kit](https://github.com/jerrylroach/agent-handoff-kit) | CLI for coordinating multiple AI coding agents on one repo (TypeScript) |
+| [kids-learning-app](https://github.com/jerrylroach/kids-learning-app) | Offline-first, privacy-friendly learning PWA with Leitner-box adaptivity (TypeScript) |
+| [research-site-astro](https://github.com/jerrylroach/research-site-astro) | Accessible Astro site template, Lighthouse 100 across categories (measured locally) |
