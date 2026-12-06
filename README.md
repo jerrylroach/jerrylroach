@@ -27,3 +27,5 @@ Open-source demos I built to show how I design, test, and document software. All
 | [data-ops-mcp](https://github.com/jerrylroach/data-ops-mcp) | MCP servers for Airflow, Spark History Server and Argo CD, with secret masking (TypeScript) |
 | [mcp-cli-tools](https://github.com/jerrylroach/mcp-cli-tools) | Readiness waiting and one-shot calls for MCP servers (Python) |
 | [repo-leak-scan](https://github.com/jerrylroach/repo-leak-scan) | Scans a working tree and full git history for secrets, internal names and hidden control characters (Python) |
+| [failure-miner](https://github.com/jerrylroach/failure-miner) | Finds where a model is wrong and turns failures into eval and training data: pass@k, failure taxonomy, grader audit, leakage-safe exports (Python) |
+| [agentic-os-template](https://github.com/jerrylroach/agentic-os-template) | Starter template giving AI coding agents a persistent, auditable working memory: tasks, handoffs, roles, skills, evals (Python) |
