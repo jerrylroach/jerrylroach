@@ -21,3 +21,9 @@ Open-source demos I built to show how I design, test, and document software. All
 | [agent-handoff-kit](https://github.com/jerrylroach/agent-handoff-kit) | CLI for coordinating multiple AI coding agents on one repo (TypeScript) |
 | [kids-learning-app](https://github.com/jerrylroach/kids-learning-app) | Offline-first, privacy-friendly learning PWA with Leitner-box adaptivity (TypeScript) |
 | [research-site-astro](https://github.com/jerrylroach/research-site-astro) | Accessible Astro site template, Lighthouse 100 across categories (measured locally) |
+| [trino-mcp](https://github.com/jerrylroach/trino-mcp) | Read-only, multi-cluster Trino MCP server with a query-to-file CLI (TypeScript) |
+| [jira-mcp](https://github.com/jerrylroach/jira-mcp) | Config-driven Jira MCP server with a Markdown-to-ADF converter and API-quirk regression tests (TypeScript) |
+| [github-multihost-mcp](https://github.com/jerrylroach/github-multihost-mcp) | One MCP server for GitHub.com and Enterprise hosts, plus PR state, checks-wait and CODEOWNERS tools (TypeScript, Python) |
+| [data-ops-mcp](https://github.com/jerrylroach/data-ops-mcp) | MCP servers for Airflow, Spark History Server and Argo CD, with secret masking (TypeScript) |
+| [mcp-cli-tools](https://github.com/jerrylroach/mcp-cli-tools) | Readiness waiting and one-shot calls for MCP servers (Python) |
+| [repo-leak-scan](https://github.com/jerrylroach/repo-leak-scan) | Scans a working tree and full git history for secrets, internal names and hidden control characters (Python) |
